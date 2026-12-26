@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SaleTAGr</string>
+    <string name="brand_wordmark">SALETAGR</string>
+    <string name="brand_tagline">Garage sale listings, QR flyers &amp; directions.</string>
+
+    <!-- Navigation -->
+    <string name="nav_create">Create</string>
+    <string name="nav_sales">Sales</string>
+    <string name="nav_admin">Admin</string>
+
+    <!-- Home / Create -->
+    <string name="mode_listing_label">3-Day Listing</string>
+    <string name="mode_listing_price">$7.99</string>
+    <string name="mode_subscription_label">Subscription</string>
+    <string name="mode_subscription_price">$35.99/mo</string>
+    <string name="mode_listing_helper">3-day event window enforced. Unlimited printable posters during the active period.</string>
+    <string name="mode_subscription_helper">Monthly plan placeholder. Account management is not available yet.</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">host@example.com</string>
+    <string name="label_title">Title</string>
+    <string name="hint_title">Garage Sale</string>
+    <string name="label_location">Location</string>
+    <string name="hint_location">123 Main St, City</string>
+    <string name="label_starts_at">Starts At</string>
+    <string name="label_ends_at">Ends At</string>
+    <string name="action_continue_checkout">Continue to Checkout</string>
+    <string name="action_pick_date">Pick Date</string>
+    <string name="action_pick_time">Pick Time</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_fill_all_fields">Please fill all listing fields</string>
+    <string name="error_start_before_end">Start must be before end</string>
+    <string name="error_three_day_window">Listing must be within a 3-day (72h) window.</string>
+
+    <!-- Simulated Checkout Dialog -->
+    <string name="checkout_sheet_title">Checkout Preview</string>
+    <string name="checkout_demo_badge">Simulated Checkout · Stripe TODO</string>
+    <string name="checkout_demo_note">Payment processing is stubbed on-device for this port. Completing checkout activates your listing locally and unlocks unlimited PDF posters.</string>
+    <string name="action_complete_checkout">Complete Checkout</string>
+    <string name="action_cancel_checkout">Cancel</string>
+
+    <!-- Success / Poster Studio -->
+    <string name="success_heading">You\'re set!</string>
+    <string name="success_subheading">Download printable posters (PDF). Unlimited prints.</string>
+    <string name="success_no_listing_heading">Checkout complete</string>
+    <string name="success_no_listing_body">No listing was included in this checkout link.</string>
+    <string name="success_tip">Tip: Print multiple copies and post around the neighborhood.</string>
+    <string name="action_download_poster">Download %1$s Poster (PDF)</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_print_poster">Print</string>
+    <string name="action_view_sale_page">View Public Sale Page</string>
+    <string name="poster_saved_msg">Poster PDF saved successfully.</string>
+    <string name="poster_scan_label">SCAN FOR DETAILS</string>
+
+    <!-- Cancel & Account -->
+    <string name="cancel_heading">Checkout canceled</string>
+    <string name="cancel_body">No checkout was completed. You can return home and try again.</string>
+    <string name="account_heading">Subscription checkout complete</string>
+    <string name="account_body">Your subscription checkout was completed. Account management is not available yet.</string>
+    <string name="action_return_home">Return home</string>
+
+    <!-- Public Sale Page -->
+    <string name="sale_ended_heading">Sale Ended</string>
+    <string name="sale_ended_body">Thanks for your interest!</string>
+    <string name="sale_not_found">Listing not found.</string>
+    <string name="action_add_google_cal">Add to Google</string>
+    <string name="action_add_ics">Add to Calendar</string>
+    <string name="action_open_maps">Open in Google Maps</string>
+    <string name="action_share_native">Share</string>
+    <string name="action_copy_link">Copy Link</string>
+    <string name="action_copied">Copied</string>
+    <string name="share_facebook">Facebook</string>
+    <string name="share_whatsapp">WhatsApp</string>
+    <string name="share_nextdoor">Nextdoor</string>
+    <string name="share_x">X</string>
+
+    <!-- Sales List -->
+    <string name="sales_title">Your Sales</string>
+    <string name="sales_empty_title">No sales yet</string>
+    <string name="sales_empty_body">Create a 3-day listing to unlock QR flyers, countdown pages, calendar invites, and directions.</string>
+    <string name="action_create_first_sale">Create a Listing</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Admin Dashboard</string>
+    <string name="admin_local_note">Local preview mode · Remote Basic Auth (ADMIN_USERNAME / ADMIN_PASSWORD) is not wired on-device.</string>
+    <string name="admin_kpi_revenue">Total Revenue</string>
+    <string name="admin_kpi_active">Active Listings</string>
+    <string name="admin_kpi_expiring">Expiring &lt;24h</string>
+    <string name="admin_tab_listings">Listings</string>
+    <string name="admin_tab_subscriptions">Subscriptions</string>
+    <string name="admin_tab_payments">Payments</string>
+    <string name="admin_tab_audit">Audit</string>
+    <string name="action_expire">Expire</string>
+    <string name="action_extend_3d">Extend 3d</string>
+    <string name="action_posters">Posters</string>
+    <string name="action_open_link">Open Page</string>
+    <string name="admin_empty_listings">No listings recorded yet.</string>
+    <string name="admin_empty_subs">No subscriptions recorded yet.</string>
+    <string name="admin_empty_payments">No payments recorded yet.</string>
+    <string name="admin_empty_audit">No audit logs recorded yet.</string>
+    <string name="content_desc_hero_banner">SaleTAGr neon geometric background banner</string>
+    <string name="content_desc_qr_code">Scannable QR code linking to the garage sale details page</string>
+    <string name="content_desc_back">Navigate back</string>
+    <string name="content_desc_app_logo">SaleTAGr price tag emblem</string>
+</resources>

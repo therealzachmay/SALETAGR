@@ -1,0 +1,8 @@
+{
+  "name": "SaleTAGr",
+  "description": "Create garage sale listings, printable QR code flyers, calendar invites, and directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
